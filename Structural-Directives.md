@@ -17,13 +17,13 @@ is actually translated to this:
 </ng-template>
 ```
 
-## What is the diffrerence between structural directvies and element directives
-Basically, structural directvies are directives that work on templates instead of elements. So instead of receiving ElementRef in the constructor, they will receive TemplateRef and ViewContainerRef to work with. 
-- TemplateRef is the ng-template that the directive is applied on
-- ViewContainerRef is an angular helper that allows us to insert elements into the DOM. we use to duplicate the template and plant it inside the correct place in the DOM
+## What is the diffrerence between structural directvies and element directives?
+Basically, structural directvies are directives that work on templates instead of elements. So instead of receiving `ElementRef` in the constructor, they will receive `TemplateRef` and `ViewContainerRef` to work with. 
+- `TemplateRef `is the ng-template that the directive is applied on
+- `ViewContainerRef `is an angular helper that allows us to insert elements into the DOM. we use to duplicate the template and plant it inside the correct place in the DOM
 
-## appIf directive - our own ngIf
-We implemented a replcement for ngIf where we recieved a single input with the same name of the directive, of type boolean and used it to decide if the create or remove a single copy of the template from the view container
+## `appIf` directive - our own `ngIf`
+We implemented a replcement for `ngIf `where we recieved a single input with the same name of the directive, of type boolean and used it to decide if the create or remove a single copy of the template from the view container
 
 ```typescript
   @Input('appIf') set condition(value: boolean) {
