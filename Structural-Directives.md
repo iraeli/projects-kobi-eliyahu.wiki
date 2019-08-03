@@ -43,8 +43,9 @@ We implemented a replcement for `ngIf `where we recieved a single input with the
 
 ## Microsyntax
 We covered the angular microsyntax which lets us write a lot of directive inputs and local variable declarations in a single short line. The rules are:
-|MicroSyntax|Is Translated to...|
-|-----------|-------------------|
+
+| MicroSyntax | Is Translated to... |
+| ----------- | ------------------- |
 | `let bla` | `let-bla` |
 | `let bla2 val` | `let-bla2="val"` |
 | `xx val` | `[ngForXx]="val"` |
