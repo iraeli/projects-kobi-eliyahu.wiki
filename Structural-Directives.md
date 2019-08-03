@@ -1,6 +1,6 @@
 # Structural Directives (02/08/2019)
 Today we have discussed structural directives.
-## What does *ngIf mean
+## What do * directive mean?
 When angular sees * in the code, it replaces it with an ng-template. 
 so this:
 ```html
